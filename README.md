@@ -9,7 +9,7 @@ An algorithm visualizer allowing you to paste a `Solution` class in C++, Java, o
 ### Personal Projects
 - [CHIP-8 Emulator](https://github.com/MatthewYu402/CHIP-8): a CHIP-8 emulator that allows you to play CHIP-8 ROMs like Pong, Space Invaders, and Tetris.
 - [LeetCode Tracker](https://github.com/MatthewYu402/LeetCode-Tracker): LeetCode problem tracker where you can rate difficulty, write down notes, upload pdf notes, and create a list of problems to do.
-- Green Leaf Website: website for my family's local restaurant, based in Hunt Valley, MD. View here: [greenleafcuisine.com](https://greenleafcuisine.com/)
+- [Green Leaf Restaurant](https://greenleafcuisine.com/): website for my family's local restaurant, based in Hunt Valley, MD.
 
 
 **University of Wisconsin-Madison** - **B.S. Computer Science \& Data Science**
